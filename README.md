@@ -74,11 +74,9 @@
 
 # 🌟 Featured Projects
 
-### 🐾 Pet Adoption Website
-Full-stack MERN application with **admin dashboard and booking system**.
-
-### 📊 Admin Dashboard
-Admin panel to **manage users, services, and bookings**.
+### *Portfolio Website*  
+Modern responsive portfolio built with modern web technologies.  
+👉 https://portfolio-4242.onrender.com/
 
 ---
 
